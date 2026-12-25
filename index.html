@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ハイアルチ塾 専用ページのイメージ</title>
+<style>
+:root{--navy:#14213d;--line:#dfe3ec;--sub:#5b6478;--accent:#f4b400}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7fa;color:var(--navy);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;line-height:1.75}
+main{max-width:1000px;margin:0 auto;padding:28px 16px 56px}
+.k{display:inline-block}
+h1{font-size:clamp(22px,6vw,30px);margin:0 0 8px;line-height:1.45}
+.lead{margin:0 0 28px;font-size:16px}
+h2{font-size:19px;margin:44px 0 14px;border-left:5px solid var(--accent);padding-left:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.step{text-align:center}
+.step h3{font-size:16px;margin:0 0 12px}
+.num{display:inline-block;width:26px;height:26px;line-height:26px;border-radius:50%;background:var(--accent);margin-right:6px;font-size:14px}
+.phone{width:230px;height:400px;margin:0 auto 12px;border:8px solid #20242e;border-radius:32px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.home{background:linear-gradient(160deg,#c9d8f0,#eef2f9);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;padding:34px 14px;align-content:start;font-size:10px;line-height:1.3}
+.app i{display:block;width:48px;height:48px;border-radius:12px;background:#fff;opacity:.65;margin:0 auto 5px}
+.app.on{font-weight:700;white-space:nowrap;margin:0 -6px}
+.app.on i{opacity:1;background:var(--navy);color:#fff;font-style:normal;font-size:11px;display:flex;align-items:center;justify-content:center;outline:3px solid var(--accent);outline-offset:2px}
+.page{padding:22px 14px;font-size:12px;gap:8px;justify-content:center}
+.logo{border:1px dashed #9aa3b5;border-radius:10px;padding:14px 6px;font-weight:700;font-size:15px}
+.btn{border-radius:10px;padding:12px 6px;font-weight:700;font-size:15px;background:var(--navy);color:#fff}
+.btn.sub{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.gap{height:10px}
+.go{font-size:13px;font-weight:700;line-height:24px;height:24px;margin:0}
+.go+.dest{margin-bottom:8px}.dest.txt.dest{margin-bottom:12px}
+.dest{height:172px;border-radius:20px;border-width:6px}
+.dest img{width:100%;height:100%;object-fit:cover;object-position:center}
+.dest.txt{justify-content:center;font-weight:700}
+.cap{font-size:14px;margin:0;color:var(--sub)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{font-size:16px;margin:0 0 8px}
+ul{margin:0;padding-left:1.2em}
+li{margin:4px 0}
+.note{font-size:13px;color:var(--sub);margin:14px 0 0}
+@media(max-width:860px){.steps,.two{grid-template-columns:1fr}.steps{gap:36px}}
+</style></head><body><main>
+<h1><span class="k">ハイアルチ塾</span> <span class="k">専用ページのイメージ</span></h1>
+<p class="lead"><span class="k">会員さんのホーム画面に</span><span class="k">「ハイアルチ塾」が並び、</span><span class="k">そこから CORISE と</span><span class="k">予約に進めます。</span></p>
+
+<div class="steps">
+<div class="step"><h3><span class="num">1</span>ホーム画面</h3>
+<div class="phone home"><div class="app"><i></i>&nbsp;</div><div class="app"><i></i>&nbsp;</div><div class="app"><i></i>&nbsp;</div><div class="app on"><i>ロゴ</i>ハイアルチ塾</div><div class="app"><i></i>&nbsp;</div><div class="app"><i></i>&nbsp;</div></div>
+<p class="cap"><span class="k">塾のロゴと名前で並びます</span></p></div>
+<div class="step"><h3><span class="num">2</span>専用ページ<span class="k">（新しく作ります）</span></h3>
+<div class="phone page"><div class="logo">ハイアルチ塾ロゴ</div><div class="gap"></div><div>ハイアルチ塾<br>データ管理使用アプリ</div><div class="btn">CORISE</div><div>by S-CADE</div><div class="gap"></div><div class="btn sub">予約はこちら</div></div>
+<p class="cap"><span class="k">ボタンは2つだけです</span></p></div>
+<div class="step"><h3><span class="num">3</span>それぞれの画面</h3>
+<p class="go">「CORISE」を押すと</p><div class="phone dest"><img src="corise.jpg" alt="CORISE の今のログイン画面"></div>
+<p class="go">「予約はこちら」を押すと</p><div class="phone dest txt">hacomono の<br>予約ページ</div>
+<p class="cap"><span class="k">どちらも今の画面のままです</span></p></div>
+</div>
+<p class="note">絵はイメージです。実際のロゴや色に合わせて作ります。</p>
+
+<h2>やること</h2>
+<div class="two">
+<div class="card"><h3>こちらで行うこと</h3><ul><li>専用ページの制作</li><li>ホーム画面のアイコンと名前の設定</li><li>iPhone・Android での動作確認</li><li>公開</li></ul></div>
+<div class="card"><h3>お願いしたいこと</h3><ul><li>ロゴ3点のご共有<span class="k">（ハイアルチ塾・CORISE・S-CADE）</span></li><li>予約ボタンの飛び先の<span class="k">ご指定</span></li><li>会員さんへのご案内<span class="k">（ホーム画面への追加）</span></li></ul></div>
+</div>
+
+<h2>ご相談：ページの置き場所</h2>
+<div class="two">
+<div class="card"><h3>① 今のホームページの中</h3>例：high-alti.jp/juku/<br><span class="k">設定のお願いはありません。</span><span class="k">公開中のホームページに</span><span class="k">手を加えます。</span></div>
+<div class="card"><h3>② 塾専用のアドレス</h3>例：juku.high-alti.jp<br><span class="k">ホームページには触れません。</span><span class="k">ドメインの設定を</span><span class="k">1行お願いします。</span></div>
+</div>
+</main></body></html>
